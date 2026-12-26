@@ -168,3 +168,29 @@
  .teacher.teacher{column-gap:10px;padding:10px}
  .teacher-label h3{font-size:19px}
 }
+
+/* V18 — phone-first hero proportions, stable with Safari's browser bars. */
+@media(max-width:767px){
+ .hero-motion.hero-mobile-fill .hero-opening{
+  align-self:stretch;min-height:0;justify-content:space-between;gap:10px;padding:12px 0 18px;
+ }
+ .hero-motion.hero-mobile-fill .home-first{
+  flex:1 0 auto;min-height:0;align-items:center;padding:42px 0 34px;
+ }
+ .hero-motion.hero-mobile-fill .hero-controls{top:0;bottom:auto;right:0}
+ .hero-motion.hero-mobile-fill .hero-scroll{bottom:0}
+ .hero-motion.hero-mobile-fill .home-second{flex:0 0 auto;padding:0}
+ .hero-motion.hero-mobile-fill .home-counts{width:100%;margin:0}
+ /* Preserve texture into the lower scene instead of a completely black fade. */
+ .hero-motion .home-pin:after{
+  background:linear-gradient(0deg,rgba(7,29,22,.87) 0%,rgba(7,29,22,.72) 23%,rgba(7,29,22,.46) 53%,rgba(7,29,22,.19) 100%);
+ }
+ .hero-motion .home-copy.hero-messages{
+  text-shadow:0 2px 14px rgba(7,29,22,.85);
+ }
+ .hero-motion .hero-message>p:not(.kicker){line-height:1.52}
+}
+@media(max-width:359px){
+ .hero-motion.hero-mobile-fill .hero-opening{padding-bottom:10px;gap:8px}
+ .hero-motion.hero-mobile-fill .home-first{padding-top:36px;padding-bottom:30px}
+}
